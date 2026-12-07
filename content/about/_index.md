@@ -17,7 +17,7 @@ socials:
 
 # One or two sentences on what you're working on right now.
 # The "Currently" block stays hidden while this is empty -- nothing is written for you.
-currently: "Reading on sequential hypothesis testing and changepoint detection, playing table tennis, trying out ultimate frisbee, and thinking about creating a club."
+currently: "Working on statistical identification of subgroup failures from reports, and a foundation model for point-of-care ultrasound. Playing table tennis, playing ultimate frisbee, and helping out with the CPH GSA."
 
 affiliations:
     - affiliation:
@@ -45,9 +45,9 @@ academia:
         end_date: "2024"
 ---
 
-**Hi!** My name is Stan, and I want to create robust yet cautious machine learning systems that can meaningfully improve patient care, especially for those in under-served communities.
+**Hi!** My name is Stan, and I care deeply about the usefulness of machine learning when deployed in the real world. I aim to develop AI systems that can meaningfully improve the lives of all individuals, especially for those in under-served communities.
 
-I care deeply about the usefulness of machine learning when deployed clinically. My current research interests revolve around algorithmic bias and methods to rigorously evaluate and monitor AI.
+My current research interests center around: **(1)** identifying *systematic AI failures* from heterogeneous user feedback, and **(2)** developing a *foundation model for point-of-care ultrasound* that can reach rural settings.
 
 I also believe in [slow science](https://en.wikipedia.org/wiki/Slow_science), which is not about time to completion but about the careful and meticulous art of advancing science.
 

@@ -14,7 +14,7 @@ links:
 venues:
   - name: "COLM 2026"
     type: conference
-  - name: "ICLR 2026 Workshop on Trustworthy AI (Spotlight)"
+  - name: "ICLR 2026 Workshop on Trustworthy AI (Oral)"
     type: workshop
 ---
 
