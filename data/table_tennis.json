@@ -2,7 +2,7 @@
   "player": "Stanley Hua",
   "source": "https://berkeleytabletennis.org/results",
   "note": "Friday-night round robin at the Berkeley Table Tennis Club. Scraped from the club's published results; only nights he appears in are listed.",
-  "updated": "2026-09-06",
+  "updated": "2026-12-07",
   "sessions": [
     {
       "date": "2025-08-29",
@@ -128,6 +128,78 @@
       "games_won": 11,
       "games_lost": 11,
       "matches_won": 2,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-09-12",
+      "rating_pre": 1531,
+      "rating": 1520,
+      "games_won": 10,
+      "games_lost": 8,
+      "matches_won": 3,
+      "matches_played": 4
+    },
+    {
+      "date": "2026-09-18",
+      "rating_pre": 1520,
+      "rating": 1504,
+      "games_won": 11,
+      "games_lost": 10,
+      "matches_won": 3,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-09-25",
+      "rating_pre": 1504,
+      "rating": 1526,
+      "games_won": 13,
+      "games_lost": 7,
+      "matches_won": 4,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-10-16",
+      "rating_pre": 1526,
+      "rating": 1459,
+      "games_won": 2,
+      "games_lost": 12,
+      "matches_won": 0,
+      "matches_played": 4
+    },
+    {
+      "date": "2026-10-30",
+      "rating_pre": 1459,
+      "rating": 1441,
+      "games_won": 11,
+      "games_lost": 7,
+      "matches_won": 3,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-11-06",
+      "rating_pre": 1441,
+      "rating": 1429,
+      "games_won": 10,
+      "games_lost": 10,
+      "matches_won": 2,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-11-20",
+      "rating_pre": 1429,
+      "rating": 1551,
+      "games_won": 15,
+      "games_lost": 7,
+      "matches_won": 5,
+      "matches_played": 5
+    },
+    {
+      "date": "2026-12-04",
+      "rating_pre": 1551,
+      "rating": 1581,
+      "games_won": 13,
+      "games_lost": 9,
+      "matches_won": 3,
       "matches_played": 5
     }
   ]
