@@ -17,7 +17,7 @@ socials:
 
 # One or two sentences on what you're working on right now.
 # The "Currently" block stays hidden while this is empty -- nothing is written for you.
-currently: "Working on statistical identification of subgroup failures from reports, and a foundation model for point-of-care ultrasound. Playing table tennis, playing ultimate frisbee, and helping out with the CPH GSA."
+currently: "Doing research, playing table tennis and helping out with the CPH graduate student association"
 
 affiliations:
     - affiliation:
@@ -47,7 +47,7 @@ academia:
 
 **Hi!** My name is Stan, and I care deeply about the usefulness of machine learning when deployed in the real world. I aim to develop AI systems that can meaningfully improve the lives of all individuals, especially for those in under-served communities.
 
-My current research interests center around: **(1)** identifying *systematic AI failures* from heterogeneous user feedback, and **(2)** developing a *foundation model for point-of-care ultrasound* that can reach rural settings.
+My current research interests center around: **(1)** identifying *systematic AI failures* from heterogeneous user feedback, and **(2)** developing a *foundation model for point-of-care ultrasound* with the hope of providing accessible diagnostics in rural settings.
 
 I also believe in [slow science](https://en.wikipedia.org/wiki/Slow_science), which is not about time to completion but about the careful and meticulous art of advancing science.
 
